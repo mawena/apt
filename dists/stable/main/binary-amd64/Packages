@@ -583,6 +583,25 @@ Description: client non officiel de pornpics.com (adultes)
  visionneuse plein écran, favoris, enregistrement des photos, code de verrouillage.
 
 Package: gligli
+Version: 1.15.0
+Architecture: amd64
+Maintainer: Charles GAMLIGO <57989130+mawena@users.noreply.github.com>
+Installed-Size: 66536
+Depends: mawena-depot, libmpv2 | libmpv1, libgtk-3-0t64 | libgtk-3-0, libglib2.0-0t64 | libglib2.0-0
+Recommends: zenity, xdg-utils
+Filename: pool/main/gligli/gligli_1.15.0_amd64.deb
+Size: 20517566
+MD5sum: 0ffe6147bba979d16dee69951fcfdef1
+SHA1: 46d2d400e4334da148d7d592a5a868656532fb27
+SHA256: c8ffc040ddeb609efb99eeb45957af7e5b097ee0bd671ee76e182ab72496c9b0
+Section: graphics
+Priority: optional
+Homepage: https://github.com/mawena/GliGli
+Description: client non officiel de pornpics.com (adultes)
+ Galeries récentes et populaires, catégories, modèles, chaînes, recherche,
+ visionneuse plein écran, favoris, enregistrement des photos, code de verrouillage.
+
+Package: gligli
 Version: 1.2.0
 Architecture: amd64
 Maintainer: Charles GAMLIGO <57989130+mawena@users.noreply.github.com>
