@@ -9081,6 +9081,48 @@ Description: bibliotheque video indexee par acteurs
  etiquette. Visionneuse web avec reprise de lecture et lectures en parallele.
  Le stockage reste sur la partition des videos.
 
+Package: eye
+Version: 2.0.0
+Architecture: all
+Maintainer: Charles GAMLIGO <gamligocharles@gmail.com>
+Installed-Size: 295474
+Depends: python3, python3-venv, ffmpeg, nginx
+Recommends: libgl1, libglib2.0-0
+Filename: pool/main/eye/eye_2.0.0_all.deb
+Size: 71741744
+MD5sum: b90ec160ac6c1637057e7de339a4546c
+SHA1: 8dac9da91b19161247b7de0efd5aeb0d80d00a48
+SHA256: a7ae9956d77794947eda9ed131c290cb223e9cd61ec91579566691709184e241
+Section: video
+Priority: optional
+Homepage: https://github.com/mawena/Eye
+Description: bibliotheque video indexee par acteurs
+ Indexe des videos en place (aucune copie du fichier), repere les visages
+ sans GPU, regroupe les passages par personne, les nomme en acteurs et les
+ etiquette. Visionneuse web avec reprise de lecture et lectures en parallele.
+ Le stockage reste sur la partition des videos.
+
+Package: eye-client
+Version: 2.0.0
+Architecture: all
+Maintainer: Charles GAMLIGO <gamligocharles@gmail.com>
+Installed-Size: 73
+Depends: python3 (>= 3.11), python3-gi, gir1.2-gtk-4.0, gir1.2-adw-1 (>= 1.5), python3-httpx
+Recommends: gir1.2-secret-1
+Filename: pool/main/eye/eye-client_2.0.0_all.deb
+Size: 16320
+MD5sum: 8d7258b5978d9061ecac031aadf82028
+SHA1: 9bbea9c3e8c7ea87744f6fd8e693bcee24a66e14
+SHA256: 1fb78db75bc5006bec7e206bd0079ee601e3701af411bf0cdc0841d544c6d845
+Section: video
+Priority: optional
+Homepage: https://github.com/mawena/Eye
+Description: client de bureau du serveur de videos Eye
+ Envoie des videos vers un serveur Eye par le protocole tus, par morceaux de
+ 8 Mo, avec pause, reprise et annulation. L'envoi reprend apres une coupure
+ reseau ou un redemarrage. Affiche aussi la liste des films du serveur et les
+ ouvre dans le navigateur. Interface GTK 4 et libadwaita.
+
 Package: gagarine
 Version: 1.0.0
 Architecture: all
