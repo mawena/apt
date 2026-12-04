@@ -9102,6 +9102,27 @@ Description: bibliotheque video indexee par acteurs
  etiquette. Visionneuse web avec reprise de lecture et lectures en parallele.
  Le stockage reste sur la partition des videos.
 
+Package: eye
+Version: 2.1.0
+Architecture: all
+Maintainer: Charles GAMLIGO <gamligocharles@gmail.com>
+Installed-Size: 295489
+Depends: python3, python3-venv, ffmpeg, nginx
+Recommends: libgl1, libglib2.0-0
+Filename: pool/main/eye/eye_2.1.0_all.deb
+Size: 71727578
+MD5sum: f47d363ddc7a9d83bcd1490f9223b144
+SHA1: 58454e9e4f4a9ea5d8d8c4ff118876ce4473d92d
+SHA256: 6097ed7632954cc01af2e3405f74d3bab12f135cc36c8d136b084a232eca0bc8
+Section: video
+Priority: optional
+Homepage: https://github.com/mawena/Eye
+Description: bibliotheque video indexee par acteurs
+ Indexe des videos en place (aucune copie du fichier), repere les visages
+ sans GPU, regroupe les passages par personne, les nomme en acteurs et les
+ etiquette. Visionneuse web avec reprise de lecture et lectures en parallele.
+ Le stockage reste sur la partition des videos.
+
 Package: eye-client
 Version: 2.0.0
 Architecture: all
