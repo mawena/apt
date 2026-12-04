@@ -10025,6 +10025,21 @@ Description: source APT et clé du dépôt mawena
  Installe la source https://apt.mawena.cloud (Paquets Ubuntu de mawena) et la clé
  qui signe ses index, pour que apt upgrade apporte les nouvelles versions.
 
+Package: mawena-depot
+Version: 0.4.0
+Architecture: all
+Maintainer: Charles GAMLIGO <57989130+mawena@users.noreply.github.com>
+Filename: pool/main/depot/mawena-depot_0.4.0_all.deb
+Size: 1464
+MD5sum: 5059186683ae6a620d22f0cf8e6fd304
+SHA1: f465823211f51a99b8fef165f13f908a2b986978
+SHA256: 4ba24c0ddbc27107dae3ba078aec5cc9d25b4b6a939d3d17d73b2da32d750f42
+Section: misc
+Priority: optional
+Description: source APT et clé du dépôt mawena
+ Installe la source https://apt.mawena.cloud (Paquets Ubuntu de mawena) et la clé
+ qui signe ses index, pour que apt upgrade apporte les nouvelles versions.
+
 Package: palabre
 Version: 1.0.0
 Architecture: all
