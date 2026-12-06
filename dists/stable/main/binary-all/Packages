@@ -3580,6 +3580,47 @@ Description: Claude Code everywhere: devices, machines and accounts
  ccs-bureau, the web server in ccs-serveur.
 
 Package: ccs
+Version: 1.32.1
+Architecture: all
+Maintainer: mawena <gamligocharles@gmail.com>
+Installed-Size: 1953
+Depends: init-system-helpers (>= 1.52), mawena-depot, jq, gnupg, procps, python3 (>= 3.10), python3-gi, python3-cryptography, gir1.2-glib-2.0, python3-markdown-it, python3-urwid
+Recommends: ccs-bureau, gnome-terminal | x-terminal-emulator, python3-setproctitle, python3-qrcode, gpg-agent, pinentry-gnome3, curl
+Suggests: ccs-serveur, gnome-shell-extension-appindicator, ricochet-agent, rsync
+Filename: pool/main/ccs/ccs_1.32.1_all.deb
+Size: 545924
+MD5sum: 3d9d89eee8984b7ac8df4299dd638f65
+SHA1: 29b9a370a74ae687123594ab04797f93ba5dead0
+SHA256: 1c4b803ad659b0238f034898f72e4e589a11207a98c558624ebc13c5714c6e35
+Section: utils
+Priority: optional
+Description: Claude Code everywhere: devices, machines and accounts
+ CCS is a complete workspace around Claude Code: a graphical chat on the
+ desktop, on the web and in Android and iPhone apps; PCs, servers and phones
+ linked by a private mesh network, with distributed jobs between machines
+ (`ccs distant`) and root commands approved from the phone; and several
+ Claude Code accounts working as one.
+ .
+ For accounts, it switches with a single command, without logging out and
+ in again. It also watches the usage of every account (5-hour session and weekly
+ limits), forecasts when a session will run out, recommends the best account,
+ switches automatically before a limit is reached (running sessions follow
+ on their next request), orchestrates the 5-hour windows of all accounts
+ (chained and staggered during active hours, expiring quota used first),
+ sends desktop notifications, analyses local Claude Code
+ logs per project, model and hour, and can start a 5-hour window early.
+ .
+ Claude Code sessions can be resumed or started inside the application, in
+ tabs of an embedded terminal, and conversations can be renamed.
+ .
+ Includes the `ccs` command, the "CCS" GTK application, a top bar
+ indicator and a systemd user service.
+ .
+ This package holds the command line, the usage service, the per-user bridge
+ and the full-screen terminal interface (`ccs tui`). The GTK application is in
+ ccs-bureau, the web server in ccs-serveur.
+
+Package: ccs
 Version: 1.4.0
 Architecture: all
 Maintainer: mawena <gamligocharles@gmail.com>
@@ -5350,6 +5391,25 @@ Size: 11708
 MD5sum: b38983eca3370e9d67952e69f3b032b0
 SHA1: 43576e3e26492a13a9c25bcf2f0d8031b2b7655c
 SHA256: 01f5492370c53786131f054ccdc111fe4c6b5df217ac0e2bfe6f2bddfb2f4749
+Section: metapackages
+Priority: optional
+Description: CCS, complete: command line, desktop application and server
+ Metapackage that installs the three CCS packages at once: ccs (command line,
+ usage service, `ccs tui`), ccs-bureau (GTK application) and ccs-serveur (web
+ interface and API, Ubuntu accounts and TOTP login).
+
+Package: ccs-all
+Source: ccs
+Version: 1.32.1
+Architecture: all
+Maintainer: mawena <gamligocharles@gmail.com>
+Installed-Size: 18
+Depends: ccs (= 1.32.1), ccs-bureau (= 1.32.1), ccs-serveur (= 1.32.1)
+Filename: pool/main/ccs/ccs-all_1.32.1_all.deb
+Size: 11770
+MD5sum: 002cec4b5e39f11536ad16b6b2095494
+SHA1: 86cba1486b6bbdab352bf95ac8f1595a52270fa2
+SHA256: f8c684a913682f39d0815c8928bea91d3d944eded3fa14a2a7e6dfa512ca21b1
 Section: metapackages
 Priority: optional
 Description: CCS, complete: command line, desktop application and server
@@ -7171,6 +7231,28 @@ Size: 205538
 MD5sum: db67c6c8f2cdcde63d6da39c7d4ca436
 SHA1: ce170116fe3351911d655feeba3a08402384a202
 SHA256: 0f5f143fba059a7c0e1648e12ec3d39ade55f6da6f4b0aae689d7abe7b8049d5
+Section: utils
+Priority: optional
+Description: CCS desktop application (GTK): Claude Code workspace
+ The "CCS" GTK application of ccs: accounts and usage, Claude Code chat,
+ files and roadmap of each project, history, analysis, settings, and the
+ top bar indicator. It can also drive the projects of a CCS server (VPS).
+
+Package: ccs-bureau
+Source: ccs
+Version: 1.32.1
+Architecture: all
+Maintainer: mawena <gamligocharles@gmail.com>
+Installed-Size: 996
+Depends: ccs (= 1.32.1), python3-gi, python3-gi-cairo, gir1.2-gtk-4.0, gir1.2-adw-1 (>= 1.5), gir1.2-vte-3.91, gir1.2-gtksource-5, gir1.2-gtk-3.0, gir1.2-ayatanaappindicator3-0.1, python3-aiohttp
+Recommends: speech-dispatcher, pulseaudio-utils, gstreamer1.0-tools, gstreamer1.0-plugins-base, gstreamer1.0-plugins-good, gstreamer1.0-pulseaudio
+Breaks: ccs (<< 0.11.0)
+Replaces: ccs (<< 0.11.0)
+Filename: pool/main/ccs/ccs-bureau_1.32.1_all.deb
+Size: 205730
+MD5sum: 9ce95f25a49073ec2da6da671c64e017
+SHA1: 5fa226f23940ff46c003b0a9cb78aa36e3eb62b0
+SHA256: 84cf11185dca1e815c30b88ae75751f186eabc0fc45d381b4ec89a1696fb76a8
 Section: utils
 Priority: optional
 Description: CCS desktop application (GTK): Claude Code workspace
@@ -9060,6 +9142,28 @@ Size: 301124
 MD5sum: a0db06ce5eae5980036e00508bb4d10b
 SHA1: 18a0a9e3122c3db475415679e7beb41b3b7d81e7
 SHA256: 40d77b5dae486bdb005d79e74d7be9681134612d2a59f3e3b9a7999e10b88b67
+Section: utils
+Priority: optional
+Description: CCS server: drive Claude Code from a browser, phone or terminal
+ Runs CCS on a server (VPS): a web interface (responsive, for phones) and an
+ API for the desktop application and `ccs tui`. Users log in with their
+ Ubuntu account (PAM, members of the "ccs" group, never root) and a
+ mandatory TOTP code. Services: ccs-auth (root, minimal), ccs-web
+ (unprivileged, 127.0.0.1:8420, behind a reverse proxy) and one bridge per
+ logged-in user.
+
+Package: ccs-serveur
+Source: ccs
+Version: 1.32.1
+Architecture: all
+Maintainer: mawena <gamligocharles@gmail.com>
+Installed-Size: 1059
+Depends: ccs (= 1.32.1), python3-aiohttp, python3-pyotp, python3-qrcode, libpam0g, adduser, systemd
+Filename: pool/main/ccs/ccs-serveur_1.32.1_all.deb
+Size: 301220
+MD5sum: 2668e4d9169fef6f2bc7e2edb9995cd7
+SHA1: 155d4b69d7a8c93a88ed8c0b2f78e8d4c1da9456
+SHA256: 469e5600c80169ffb0d31212171dc0dc5a5df9adf6ffb60ce2a453a4466b44ba
 Section: utils
 Priority: optional
 Description: CCS server: drive Claude Code from a browser, phone or terminal
