@@ -4,7 +4,7 @@ Hash: SHA512
 Architectures: amd64 all
 Codename: stable
 Components: main
-Date: Mon, 07 Dec 2026 10:45:27 +0000
+Date: Mon, 07 Dec 2026 10:45:31 +0000
 Description: Paquets Ubuntu de mawena
 Label: mawena
 Origin: mawena
@@ -31,8 +31,8 @@ SHA512:
  5820076f55f24f8b854270aa80e59243446a92d5a97e96135adf922148511d8f29e488e6e3061ed566cfdb0b5e6bfb28914912362146cd9ca60a20cd2c1919ea            11845 main/binary-amd64/Packages.gz
 -----BEGIN PGP SIGNATURE-----
 
-iHUEARYKAB0WIQRgoguyIckdrfOd1VtFawEpMPqQHQUCaxaORwAKCRBFawEpMPqQ
-HZoLAQDqwFhtgiA9PC041dJDhOc638aFSXYzrO4Fhl+VYshUYgEAgAfD7Cl9K7mR
-ruu9Idb0Or1cW7rdlHUsDWDiVMUnWAw=
-=uZ7j
+iHUEARYKAB0WIQRgoguyIckdrfOd1VtFawEpMPqQHQUCaxaOSwAKCRBFawEpMPqQ
+HZArAP9IUw0n3M6HCbZ+an5TrEEZ5NQcPmg4AwqXnn/1alqWHgD/TA4Ilb6CMrpB
+RqfaiZ1eb5XTLw/zpJiZ2TF29R4bVwc=
+=JCdZ
 -----END PGP SIGNATURE-----
