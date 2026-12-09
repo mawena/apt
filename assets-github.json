@@ -1,4 +1,8 @@
 {
+ "mawena/CCS/2.2.1/ccs-all_2.2.1_all.deb": "ccs-all_2.2.1_all.deb",
+ "mawena/CCS/2.2.1/ccs-bureau_2.2.1_all.deb": "ccs-bureau_2.2.1_all.deb",
+ "mawena/CCS/2.2.1/ccs-serveur_2.2.1_all.deb": "ccs-serveur_2.2.1_all.deb",
+ "mawena/CCS/2.2.1/ccs_2.2.1_all.deb": "ccs_2.2.1_all.deb",
  "mawena/CCS/v0.1.0/ccs_0.1.0_all.deb": "ccs_0.1.0_all.deb",
  "mawena/CCS/v0.10.0/ccs_0.10.0_all.deb": "ccs_0.10.0_all.deb",
  "mawena/CCS/v0.10.1/ccs_0.10.1_all.deb": "ccs_0.10.1_all.deb",
