@@ -1103,6 +1103,29 @@ Description: connexion unique et double facteur devant nginx
  chaque requête par la directive auth_request. Comptes créés par lien
  d'invitation. Un seul binaire, quelques Mo de mémoire, base SQLite.
 
+Package: portier
+Version: 0.9.0
+Architecture: amd64
+Maintainer: mawena <57989130+mawena@users.noreply.github.com>
+Installed-Size: 4596
+Depends: libc6 (>= 2.34), libgcc-s1, libpam0g, libpam-modules, mawena-depot
+Suggests: nginx
+Filename: pool/main/portier/portier_0.9.0_amd64.deb
+Size: 1834648
+MD5sum: bb7f4ac7f0f378e9efae182a0ceff408
+SHA1: 995bae0d838c5fb95d7dded4d9bd49de64c92d8b
+SHA256: a637881e969ddc137e2212cf30113f3b8e5c5ab3d802506a18478e901bf2d696
+Section: net
+Priority: optional
+Homepage: https://github.com/mawena/Portier
+Description: connexion unique et double facteur devant nginx
+ Portier est une seule porte d'entrée pour les services web d'un domaine :
+ connexion unique (cookie valable sur tous les sous-domaines), mot de passe
+ Argon2id ou compte Ubuntu (PAM), puis code TOTP, droits par service, page
+ d'accueil des services et journal des connexions. nginx le consulte avant
+ chaque requête par la directive auth_request. Comptes créés par lien
+ d'invitation. Un seul binaire, quelques Mo de mémoire, base SQLite.
+
 Package: ricochet-agent
 Version: 0.1.0
 Architecture: amd64
