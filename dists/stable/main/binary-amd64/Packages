@@ -920,6 +920,29 @@ Description: connexion unique et double facteur devant nginx
  d'invitation. Un seul binaire, quelques Mo de mémoire, base SQLite.
 
 Package: portier
+Version: 0.11.0
+Architecture: amd64
+Maintainer: mawena <57989130+mawena@users.noreply.github.com>
+Installed-Size: 5192
+Depends: libc6 (>= 2.34), libgcc-s1, libpam0g, libpam-modules, mawena-depot
+Suggests: nginx
+Filename: pool/main/portier/portier_0.11.0_amd64.deb
+Size: 2000988
+MD5sum: 36a560a214b6fcf0e57649f354a09eda
+SHA1: 85eadf234becf912d01e9232aebe8c6c7bdf3c30
+SHA256: fd012eb369feb8c12f67fd61f62e695b5ee36a95c7c1f94c5bca0718513a38c0
+Section: net
+Priority: optional
+Homepage: https://github.com/mawena/Portier
+Description: connexion unique et double facteur devant nginx
+ Portier est une seule porte d'entrée pour les services web d'un domaine :
+ connexion unique (cookie valable sur tous les sous-domaines), mot de passe
+ Argon2id ou compte Ubuntu (PAM), puis code TOTP, droits par service, page
+ d'accueil des services et journal des connexions. nginx le consulte avant
+ chaque requête par la directive auth_request. Comptes créés par lien
+ d'invitation. Un seul binaire, quelques Mo de mémoire, base SQLite.
+
+Package: portier
 Version: 0.2.0
 Architecture: amd64
 Maintainer: mawena <57989130+mawena@users.noreply.github.com>
