@@ -58,6 +58,36 @@ Description: Wi-Fi hotspot that shares the connection without dropping the Wi-Fi
  the hotspot, password and QR code, connected devices) and a preferences
  window. The "antenne" command does the same from a terminal.
 
+Package: antenne
+Version: 0.2.0
+Architecture: all
+Maintainer: mawena <57989130+mawena@users.noreply.github.com>
+Installed-Size: 146
+Depends: mawena-depot, python3 (>= 3.10), hostapd, dnsmasq-base, iw, iptables, network-manager, pkexec, systemd
+Recommends: qrencode, gnome-shell (>= 46)
+Filename: pool/main/antenne/antenne_0.2.0_all.deb
+Size: 38620
+MD5sum: f52ed1fc0717804bb9345e4aee76dc41
+SHA1: 45bc47e4ea036486c6d8f0a95faa2e584311999c
+SHA256: bfb48e25b52588f634dceea8ea61e84ee9317d8c8662c0d429811c04a057cddc
+Section: net
+Priority: optional
+Homepage: https://github.com/mawena/antenne
+Description: Wi-Fi hotspot that shares the connection without dropping the Wi-Fi
+ Antenne shares the PC's internet connection (Wi-Fi, Ethernet, phone
+ tethering) through a Wi-Fi access point, while the PC stays connected to
+ its own Wi-Fi network. NetworkManager cannot do this on cards such as the
+ Intel AX2xx (it forces the card back into station mode); Antenne runs
+ hostapd on a virtual interface instead, with dnsmasq for DHCP and NAT
+ rules that are always cleaned up.
+ .
+ Several hotspots can be saved (network name, password, WPA2/WPA3 or open,
+ hidden network, band and channel, client limit and isolation, address
+ range, DNS servers, start at boot, automatic stop when unused); one runs
+ at a time. A GNOME Shell extension adds a quick settings toggle (choose
+ the hotspot, password and QR code, connected devices) and a preferences
+ window. The "antenne" command does the same from a terminal.
+
 Package: ccs
 Version: 0.1.0
 Architecture: all
