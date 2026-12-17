@@ -1,28 +1,28 @@
 Architectures: amd64 all
 Codename: stable
 Components: main
-Date: Thu, 17 Dec 2026 07:05:05 +0000
+Date: Thu, 17 Dec 2026 12:31:33 +0000
 Description: Paquets Ubuntu de mawena
 Label: mawena
 Origin: mawena
 Suite: stable
 MD5Sum:
- ce0faf32ffff400162a65c5f087010b6           845282 main/binary-all/Packages
- 917aa49f673bd9d5d33e02edf09f358a            81622 main/binary-all/Packages.gz
+ 5b341c43510a7cf13cecf8b3c99acd1f           850242 main/binary-all/Packages
+ f21e4e0f12abbcc15ee5974a9bcd6ca5            82030 main/binary-all/Packages.gz
  faeaf6cd67c3a39c66ff65cd04d8edfa            79133 main/binary-amd64/Packages
  83f0e8f5ecb74852ddb0d7f3da063e3e            12299 main/binary-amd64/Packages.gz
 SHA1:
- 8dfab2ee81d9a77b7bdf8ca93e0b2444a3e2e48d           845282 main/binary-all/Packages
- 5703b700d2dddc4b85272e5f92f9403d146ed531            81622 main/binary-all/Packages.gz
+ ec957b741ec7206a6080d5ced29c86a6e4f5dff6           850242 main/binary-all/Packages
+ 781f390be559d0c7756b5bf19a4a4a66325955c8            82030 main/binary-all/Packages.gz
  dfd7c8aabdfac8f14bab2629dd4568b3282206cf            79133 main/binary-amd64/Packages
  873e1d6a690ac5693175fbcaf588624d81d4a625            12299 main/binary-amd64/Packages.gz
 SHA256:
- 24a4f5cac74358688f11d1b83e11339f2f8923022dbc6df50bcbe3e7090f1ad5           845282 main/binary-all/Packages
- 1bbb23816255cf1953510b6c209f657971917726d2f89a6d47f1bc503f753444            81622 main/binary-all/Packages.gz
+ 6d42a4def6b62e822a933ab2a32ac6736c3029daaba4578174d98725ea5e94fa           850242 main/binary-all/Packages
+ 868935c4b2e655ab96ebdad00a86726b5b52b1af4c40558dd89a856267b21dfc            82030 main/binary-all/Packages.gz
  2e358adbbe564e20d35b35cfed2c072a171daddad9d7cbb890126c615f2ca345            79133 main/binary-amd64/Packages
  2b2622a76ea33d0b9ab8d5eaa96fd6a257437efea84afb868f446298bea9b9fd            12299 main/binary-amd64/Packages.gz
 SHA512:
- 6844a4c44d556ebb7ee00ab8bcbd07735ff9916b6928ad177623af720e42de30085b0ba6d8f183d4b60dc7b56260f98abcde49572446d0545d18e93390a3b287           845282 main/binary-all/Packages
- fc0d7153bcdda5dca014722fd13ff0a179a663e28a32075770def71e8f7923522ebfd30c64aa6da530a1c22bc010366a4cc83f7ace4aeecca328bc54bf8c4af7            81622 main/binary-all/Packages.gz
+ bcc10655e3ecc0f22258445154646dcd09085578560eeff88336316b31e6f05dd49a3415e66f6f2083d41654621c84d2037dda9c8fe216d5af6ae671263fb5b0           850242 main/binary-all/Packages
+ 06f189f064df4e1671052a347b41ef8a09c2779e290886b36dc57be727ef030b68a9fbfb7b33d89f6728b7d23d530b08b975561dc2413c08d400ee11561384b5            82030 main/binary-all/Packages.gz
  92508beb7b36ada153518ba567e38bc70f088b5fbd32b30c63deee374c1b541cf183bb0b6832f4c69cd58eaefc20bbb1dd9dd800a4699ac0c2ad05895eeb4826            79133 main/binary-amd64/Packages
  ac0bd59a740daa7f7082063aae7b44f87d16b56f3c5e313db3f1833c25e00d6853af31371d2331bc68bb157596656757ac423105494cf7c57a71fd46a24319ce            12299 main/binary-amd64/Packages.gz
