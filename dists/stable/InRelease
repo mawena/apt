@@ -4,35 +4,35 @@ Hash: SHA512
 Architectures: amd64 all
 Codename: stable
 Components: main
-Date: Sat, 19 Dec 2026 00:19:12 +0000
+Date: Sat, 19 Dec 2026 01:37:17 +0000
 Description: Paquets Ubuntu de mawena
 Label: mawena
 Origin: mawena
 Suite: stable
 MD5Sum:
- 4c29152cc234fb940e162e7b98e7a56a           904802 main/binary-all/Packages
- 7813d676f05f29c5a931bc314a34caba            86707 main/binary-all/Packages.gz
+ f60f568e286f7d1ea57b249489e2622e           909762 main/binary-all/Packages
+ 16b440aac2da95a054fdfdef4944b92a            87132 main/binary-all/Packages.gz
  faeaf6cd67c3a39c66ff65cd04d8edfa            79133 main/binary-amd64/Packages
  83f0e8f5ecb74852ddb0d7f3da063e3e            12299 main/binary-amd64/Packages.gz
 SHA1:
- 400433921d2d4a6fbc1244ef34f21b27d57ea7b6           904802 main/binary-all/Packages
- 5fa9b995b40b53c6ef00e08ec8f1b02e30d63727            86707 main/binary-all/Packages.gz
+ b4458e4d4a7ce38f1c87c8f940d0bd5bc669c4ee           909762 main/binary-all/Packages
+ 05fe21f86a515e387dc302ae74022ba5afa8374a            87132 main/binary-all/Packages.gz
  dfd7c8aabdfac8f14bab2629dd4568b3282206cf            79133 main/binary-amd64/Packages
  873e1d6a690ac5693175fbcaf588624d81d4a625            12299 main/binary-amd64/Packages.gz
 SHA256:
- c58d7147ab363a623b08a5deeccd8ee9216e4221cad2b8e535834b1227a53772           904802 main/binary-all/Packages
- d4478b59fbe0195209ee087ada8cb62bccbc226c8755e16243e76788025c84ec            86707 main/binary-all/Packages.gz
+ 8f55a2c18891961e64ed0e3725a223d3566d57691bb056ea6c787bb15d028e3d           909762 main/binary-all/Packages
+ de898d43cf00423208dc5b04bb000f8987bc73f4f476b0e52cc173bbe52aeb1c            87132 main/binary-all/Packages.gz
  2e358adbbe564e20d35b35cfed2c072a171daddad9d7cbb890126c615f2ca345            79133 main/binary-amd64/Packages
  2b2622a76ea33d0b9ab8d5eaa96fd6a257437efea84afb868f446298bea9b9fd            12299 main/binary-amd64/Packages.gz
 SHA512:
- c3f7b7a61df9cb77d3566012dd8bbc6f2ce40fbf6743637ce65cf13086a94363bb300cd633f046fc0ecf56880b58cabf70a141d64ff3352d3dce0d34f38ddfd6           904802 main/binary-all/Packages
- 1116eaf015092be8950170abc8fa7178a46cc7fc246e7b41e467ea49684165d6af9bcd2e6bf347bccce20b53e67670aff051cf3e4330b3c2fc77716f48d8c455            86707 main/binary-all/Packages.gz
+ f108cafbd81ed07bef9eea3ba8629c57bc44310db9402a430a520b87107c1dc6b4e0d40cddae1250aae4410d12bb84381bfbb404035abb41376e4c9ab6540520           909762 main/binary-all/Packages
+ d6750e73306bc1f6f186b177743a682a7b9ce74a6deacbde0db5cfa0d7fa7563d687a3206ad7656bf54a7342d88c622f0dbc3701cf98719bac0609c4ec30903a            87132 main/binary-all/Packages.gz
  92508beb7b36ada153518ba567e38bc70f088b5fbd32b30c63deee374c1b541cf183bb0b6832f4c69cd58eaefc20bbb1dd9dd800a4699ac0c2ad05895eeb4826            79133 main/binary-amd64/Packages
  ac0bd59a740daa7f7082063aae7b44f87d16b56f3c5e313db3f1833c25e00d6853af31371d2331bc68bb157596656757ac423105494cf7c57a71fd46a24319ce            12299 main/binary-amd64/Packages.gz
 -----BEGIN PGP SIGNATURE-----
 
-iHUEARYKAB0WIQRgoguyIckdrfOd1VtFawEpMPqQHQUCayXNgAAKCRBFawEpMPqQ
-HZUOAP9zOnsXtBJ3JaUfKbRaRbJDrrxcjK4Eb3HwsQO5+OrJtgD+IQSdDgQG2Hh6
-4Cb8Lw8wRAVK/9K+UAgwPzC+HOTGsAg=
-=kyWn
+iHUEARYKAB0WIQRgoguyIckdrfOd1VtFawEpMPqQHQUCayXfzQAKCRBFawEpMPqQ
+HYbGAP9L0Bov71GG5vwj43WhHIDiFCxibjUupns3pU2TtTv1hwEApWnny5Xn9uxg
+6gMts+hXe5DtsrWLijoTwmKZWkdR5g0=
+=uaa8
 -----END PGP SIGNATURE-----
