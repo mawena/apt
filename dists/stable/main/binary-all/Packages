@@ -17044,6 +17044,27 @@ Description: Hangar desktop app: send links, torrents and files to a Storage Box
  resumable chunks (tus) read in place, shows the task queue with progress and
  controls, browses the Storage Box and can be the default magnet handler.
 
+Package: hangar-bureau
+Source: hangar
+Version: 1.9.0
+Architecture: all
+Maintainer: mawena <gamligocharles@gmail.com>
+Installed-Size: 68
+Depends: python3 (>= 3.11), python3-gi, gir1.2-gtk-4.0, gir1.2-adw-1, python3-httpx
+Recommends: mawena-depot
+Filename: pool/main/hangar/hangar-bureau_1.9.0_all.deb
+Size: 15320
+MD5sum: 7ef8b46374347cae0841d5539edce19a
+SHA1: 1b2e70f7cd07ca60ff20ac405c6f1f2c4caab2f2
+SHA256: a72b80c7ba79566028e83945ac62e55c3dc82a2716e0bc4dc0b91d5598e917aa
+Section: net
+Priority: optional
+Description: Hangar desktop app: send links, torrents and files to a Storage Box
+ GTK 4 and libadwaita client for the Hangar server. It hands direct links,
+ magnets and .torrent files to the server, uploads local files of any size by
+ resumable chunks (tus) read in place, shows the task queue with progress and
+ controls, browses the Storage Box and can be the default magnet handler.
+
 Package: hangar-serveur
 Source: hangar
 Version: 0.1.0
@@ -17277,6 +17298,28 @@ Size: 90850
 MD5sum: b356d01a3ab3deee1c683e7fa2b1619e
 SHA1: c9be48b02b72410401bded90e0786d1b553515f8
 SHA256: 8d84e8dcf70ba95f6e7c67493316adf766552df6addad7330d1b52edaccd089d
+Section: net
+Priority: optional
+Description: Hangar server: fills a Storage Box from links, torrents and uploads
+ Hangar receives direct links, magnets, .torrent files and resumable uploads
+ (tus) from its iPhone, desktop and Android apps, and writes them straight to
+ a Hetzner Storage Box mounted with sshfs, without a local buffer the size of
+ the file. It keeps a task queue with progress, speed, pause, resume after a
+ restart, cancel and history, and offers a file browser for the Box.
+
+Package: hangar-serveur
+Source: hangar
+Version: 1.9.0
+Architecture: all
+Maintainer: mawena <gamligocharles@gmail.com>
+Installed-Size: 371
+Depends: init-system-helpers (>= 1.52), python3 (>= 3.11), python3-fastapi, python3-uvicorn, python3-httpx, python3-cryptography, python3-pil, ffmpeg, aria2, sshfs, fuse3
+Recommends: rclone, libheif-examples, mawena-depot
+Filename: pool/main/hangar/hangar-serveur_1.9.0_all.deb
+Size: 102066
+MD5sum: eb854bba5e5217587335030a4e7a4fcd
+SHA1: 6a6ac0164ec5e86d8b28fee05bfec772f2775c62
+SHA256: eae52a7131641ffd62fa0121d2ff46220fe1f2888327c42b9f914c04e878f94c
 Section: net
 Priority: optional
 Description: Hangar server: fills a Storage Box from links, torrents and uploads
