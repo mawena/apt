@@ -1687,6 +1687,25 @@ Description: relais de Ricochet, contrôle à distance de machines
  interface web (état des machines, terminal dans le navigateur, journal
  d'audit) et son service systemd. nginx assure le HTTPS devant lui.
 
+Package: tailscale
+Version: 1.106.6
+Architecture: amd64
+Maintainer: Tailscale Inc <info@tailscale.com>
+Installed-Size: 77230
+Depends: iptables
+Recommends: tailscale-archive-keyring (>= 1.35.181), iproute2
+Conflicts: tailscale-relay
+Replaces: tailscale-relay
+Filename: pool/main/tailscale/tailscale_1.106.6_amd64.deb
+Size: 41166064
+MD5sum: 1b4256085594ef843d76d44ceed77a8f
+SHA1: c556a0b52afa248fb94ec79d0a79a989a8acd3f1
+SHA256: b6be8819e3c19ce4eaa9abb0e65a7bf4bd795087232f03499fb1320b09492603
+Section: net
+Priority: extra
+Homepage: https://www.tailscale.com
+Description: The easiest, most secure, cross platform way to use WireGuard + oauth2 + 2FA/SSO
+
 Package: vigie
 Version: 0.1.0
 Architecture: amd64
