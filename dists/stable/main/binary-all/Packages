@@ -18592,6 +18592,31 @@ Description: GNOME desktop in a web browser
  per desktop (TigerVNC on a private Unix socket and gnome-session) and relays
  the screen to noVNC. The gnome-web command lists and closes the desktops.
 
+Package: gnome-web-desktop
+Version: 0.4.0
+Architecture: all
+Maintainer: Charles GAMLIGO <57989130+mawena@users.noreply.github.com>
+Installed-Size: 243
+Depends: python3, python3-aiohttp, python3-pampy, python3-qrcode, python3-gi, python3-numpy, python3-pil, gir1.2-gstreamer-1.0, gstreamer1.0-pipewire, gstreamer1.0-plugins-base, pulseaudio-utils, tigervnc-standalone-server, novnc, xauth, x11-xserver-utils, openssl, dconf-cli, dbus-user-session, libpam-systemd, polkitd, ubuntu-session, gnome-shell, gnome-shell-extension-ubuntu-dock, gnome-shell-extension-appindicator, gnome-shell-extension-desktop-icons-ng, nautilus, gnome-terminal, gnome-control-center, gnome-text-editor, gnome-system-monitor, gnome-keyring, librsvg2-common, at-spi2-core, rtkit, gvfs-backends, ubuntu-settings, ubuntu-wallpapers, pipewire-pulse, wireplumber, yaru-theme-gtk, yaru-theme-icon, fonts-ubuntu, xdg-user-dirs-gtk
+Recommends: firefox, evince, eog, file-roller, gnome-calculator, gnome-disk-utility, baobab, gnome-characters, gnome-font-viewer, gnome-logs, xdg-utils, fonts-noto-color-emoji, language-selector-gnome
+Filename: pool/main/gnome-web/gnome-web-desktop_0.4.0_all.deb
+Size: 64674
+MD5sum: a3d4614faa513fb8e0a067e21d4d7776
+SHA1: db792c09fa88126bd1d9cbda0473717d71611632
+SHA256: c1c2477ef91bfc4fca0416c7eba8df088c33590d2c66ee80dde520d900d4e386
+Section: gnome
+Priority: optional
+Homepage: https://github.com/mawena/GNOME-WEB
+Description: GNOME desktop in a web browser
+ Type the address of the machine in a web browser, log in with the usual Linux
+ account and get a complete Ubuntu GNOME desktop. The desktop keeps running
+ when the browser tab is closed.
+ .
+ A small HTTPS portal authenticates users with PAM, starts one systemd service
+ per desktop (gnome-session on a virtual screen, behind a private Unix socket)
+ and relays the screen to noVNC. The gnome-web command lists and closes the
+ desktops.
+
 Package: hangar-bureau
 Source: hangar
 Version: 0.3.0
