@@ -1,3 +1,40 @@
+Package: biblio
+Version: 0.2.0
+Architecture: amd64
+Maintainer: mawena <57989130+mawena@users.noreply.github.com>
+Installed-Size: 30840
+Depends: libgtk-3-0t64 | libgtk-3-0, libmpv2, libsecret-1-0, libc6 (>= 2.39), libstdc++6, mawena-depot
+Filename: pool/main/biblio/biblio_0.2.0_amd64.deb
+Size: 9178952
+MD5sum: a24c84fa4b1ff4805d5982e43f52c98d
+SHA1: 1c5152434439c345030e5f3cfc4e92b95c1685c1
+SHA256: 022b03e7b28926ffbf64fc07e83e3334c022c794f98ec9813e3648ddf175c425
+Section: sound
+Priority: optional
+Homepage: https://biblio.mawena.cloud
+Description: bibliothèque musicale synchronisée
+ Écoutez votre musique sur tous vos appareils : import avec informations
+ remplies automatiquement, listes, favoris, synchronisation et mode hors ligne.
+
+Package: biblio-serveur
+Version: 0.2.0
+Architecture: amd64
+Maintainer: mawena <57989130+mawena@users.noreply.github.com>
+Installed-Size: 58556
+Depends: libc6 (>= 2.39), adduser, sqlite3
+Recommends: libchromaprint-tools, rclone
+Filename: pool/main/biblio/biblio-serveur_0.2.0_amd64.deb
+Size: 14056568
+MD5sum: c7dfe3d73ad08b0628a587aeff186bdf
+SHA1: 0194d4e22f9ba248f7cdb64990abfcc77d184cc0
+SHA256: 4cdf38ccfa858d03dc949b12bf5673738d806cacf57fe1ecb1197e82619f39e0
+Section: web
+Priority: optional
+Homepage: https://github.com/mawena/BIBLIO
+Description: serveur de BIBLIO, bibliothèque musicale synchronisée
+ Comptes sur invitation, bibliothèque privée synchronisée sur tous les appareils,
+ catalogue commun avec droits enregistrés, sources en ligne, application web.
+
 Package: coffre
 Version: 0.1.0
 Architecture: amd64
