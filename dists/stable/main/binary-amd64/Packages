@@ -110,6 +110,25 @@ Description: serveur de BIBLIO, bibliothèque musicale synchronisée
  Comptes sur invitation, bibliothèque privée synchronisée sur tous les appareils,
  catalogue commun avec droits enregistrés, sources en ligne, application web.
 
+Package: biblio-serveur
+Version: 0.5.0
+Architecture: amd64
+Maintainer: mawena <57989130+mawena@users.noreply.github.com>
+Installed-Size: 58780
+Depends: libc6 (>= 2.39), adduser, sqlite3
+Recommends: libchromaprint-tools, rclone
+Filename: pool/main/biblio/biblio-serveur_0.5.0_amd64.deb
+Size: 14080516
+MD5sum: 25d14dbc0d0835b43724c8b9c8462a8f
+SHA1: 2c368ae5932777ab8e0b16258d1455e2a6b3022a
+SHA256: ec826453eaeb432f7cdb119a7c6766dfa33ea3b83182932ace0ce6b4693fe1d8
+Section: web
+Priority: optional
+Homepage: https://github.com/mawena/BIBLIO
+Description: serveur de BIBLIO, bibliothèque musicale synchronisée
+ Comptes sur invitation, bibliothèque privée synchronisée sur tous les appareils,
+ catalogue commun avec droits enregistrés, sources en ligne, application web.
+
 Package: coffre
 Version: 0.1.0
 Architecture: amd64
