@@ -70,6 +70,24 @@ Description: bibliothèque musicale synchronisée
  Écoutez votre musique sur tous vos appareils : import avec informations
  remplies automatiquement, listes, favoris, synchronisation et mode hors ligne.
 
+Package: biblio
+Version: 0.8.0
+Architecture: amd64
+Maintainer: mawena <57989130+mawena@users.noreply.github.com>
+Installed-Size: 31472
+Depends: libgtk-3-0t64 | libgtk-3-0, libmpv2, libsecret-1-0, libc6 (>= 2.39), libstdc++6, mawena-depot
+Filename: pool/main/biblio/biblio_0.8.0_amd64.deb
+Size: 9324828
+MD5sum: b5538c8b19bdda8005bedf7c2cf76e45
+SHA1: ab1594ca784f291e9c80f6d13442e3185ce8a2d0
+SHA256: 89833418d1c9703f265e2cf29db81715393885957f375378388892d2e497be54
+Section: sound
+Priority: optional
+Homepage: https://biblio.mawena.cloud
+Description: bibliothèque musicale synchronisée
+ Écoutez votre musique sur tous vos appareils : import avec informations
+ remplies automatiquement, listes, favoris, synchronisation et mode hors ligne.
+
 Package: biblio-serveur
 Version: 0.2.0
 Architecture: amd64
@@ -196,6 +214,25 @@ Size: 14096264
 MD5sum: c48cc9661689b3edf9cdab06232e3b73
 SHA1: b51eb1e24ef99cff5a5cbbc15b6ade7a8fcc6bca
 SHA256: ec94007e11ad9b48cd90d0db3a34f38d4cf644db6df404e8c5126fbca428de33
+Section: web
+Priority: optional
+Homepage: https://github.com/mawena/BIBLIO
+Description: serveur de BIBLIO, bibliothèque musicale synchronisée
+ Comptes sur invitation, bibliothèque privée synchronisée sur tous les appareils,
+ catalogue commun avec droits enregistrés, sources en ligne, application web.
+
+Package: biblio-serveur
+Version: 0.8.0
+Architecture: amd64
+Maintainer: mawena <57989130+mawena@users.noreply.github.com>
+Installed-Size: 59144
+Depends: libc6 (>= 2.39), adduser, sqlite3, ffmpeg
+Recommends: libchromaprint-tools, rclone
+Filename: pool/main/biblio/biblio-serveur_0.8.0_amd64.deb
+Size: 14114324
+MD5sum: 9bf5b39cbb9b13591c06506f614f4fa9
+SHA1: 501325efb6c4e32d68b5fd232e8794faf530c949
+SHA256: fed88788e9905d083813b982e31d6179eba0c77bfce43241fc6c8f7d9c487027
 Section: web
 Priority: optional
 Homepage: https://github.com/mawena/BIBLIO
